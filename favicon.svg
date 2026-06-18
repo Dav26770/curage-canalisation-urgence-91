@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Curage Canalisation Urgence 91">
+  <rect width="64" height="64" rx="14" fill="#1C2E20"/>
+  <path d="M16 20h32" stroke="#2F5D3A" stroke-width="0" />
+  <!-- conduite / flux -->
+  <path d="M14 24c8 0 8 16 18 16s10-16 18-16" fill="none" stroke="#F3EEE2" stroke-width="5" stroke-linecap="round"/>
+  <path d="M14 24c8 0 8 16 18 16s10-16 18-16" fill="none" stroke="#2F5D3A" stroke-width="5" stroke-linecap="round" opacity="0.0"/>
+  <!-- goutte ambre -->
+  <path d="M32 42c-4.2 0-7.5 3.4-7.5 7.6 0 4.2 3.3 7.4 7.5 7.4s7.5-3.2 7.5-7.4c0-3.6-4.4-9.2-7.5-12.6z" transform="translate(0 -8)" fill="#E0A24A"/>
+  <circle cx="32" cy="44" r="2.4" fill="#1C2E20"/>
+</svg>
